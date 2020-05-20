@@ -3,6 +3,10 @@
 `git clone https://github.com/auvzhcet/AUV_ROS_Simulation.wiki.git`*
 
 ---
+## Introduction
+This repository gives the insights for designing 3-D models for arenas and controlling of AUV in simulations.
+
+---
 ## Content
 1. [To open the simulation](https://github.com/auvzhcet/AUV_ROS_Simulation/wiki#to-open-the-simulation)
 2. [To import these models in Gazebo GUI](https://github.com/auvzhcet/AUV_ROS_Simulation/wiki#to-import-these-models-in-gazebo-gui)
@@ -13,10 +17,14 @@
 ---
 ### To open the simulation
 1. Copy all the model folders present in
-
-```bash
-sea_simulation/models_sea
-```
+  a. SAVe folder
+  ```bash
+  sea_simulation/models_sea/SAVe_models
+  ```
+  b. SAUVC folder
+  ```
+  sea_simulation/models_sea/SAUVC_models
+  ```
 into your Gazebo directory
 ```
 ~/.gazebo/models/
@@ -25,7 +33,7 @@ into your Gazebo directory
 
 2. Navigate to 
  ```bash
- cd /home/AUV_SOFTWARE/sea_simulation
+ cd /home/AUV_SOFTWARE/sea_simulation/
  ```
  and run
  ```
